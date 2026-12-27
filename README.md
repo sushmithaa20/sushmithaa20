@@ -17,7 +17,7 @@
 
 
 :woman_technologist: About Me :
-  Recent CSE graduate with a stellar 9.0 CGPA from MITE. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> .
+  Senior Automation Engineer with 3.8 years of professional experience. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> .
  - :telescope:   Currently scripting automation solutions using Java, Selenium, and Appium at Resideo Smart Home Technologies.
  - :seedling:  Ongoing learning in Java and ReactJS.
  - :mailbox:Connect with me on LinkedIn:<a href="https://www.linkedin.com/in/sushmitha-angadi/"> <b>Linkdin</b> </a> 
